@@ -4,7 +4,7 @@ Page de vote pour le **Prix du leadership féminin · Cercle Genesi 2026**.
 
 La page contient un bouton « Je vote pour Tracy 🤍 ». Ce bouton ouvre la messagerie du visiteur avec un e-mail déjà rempli :
 
-- **Destinataire :** genesiclub.paris@gmail.com
+- **Destinataire :** genesiclub.paris
 - **Objet :** Vote — Tracy · Maison Len'arts
 - **Message :** Je vote pour Tracy · Maison Len'arts 🤍
 
